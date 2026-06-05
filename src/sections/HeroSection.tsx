@@ -121,17 +121,16 @@ const HeroSection: React.FC = () => {
       {/* Split-Panel Overlay */}
       <div
         ref={panelRef}
-        className="absolute left-[5%] md:left-[10%] lg:left-[15%] top-1/2 -translate-y-1/2 flex flex-col md:flex-row"
+        className="absolute left-[5%] md:left-[8%] lg:left-[12%] top-1/2 -translate-y-1/2 flex flex-col md:flex-row"
         style={{ opacity: 0 }}
       >
         {/* Left Panel - Navy with Heading */}
-        <div className="bg-navy p-6 md:p-8 lg:p-10 w-[300px] md:w-[380px] lg:w-[420px]">
+        <div className="bg-navy p-6 md:p-8 lg:p-10 w-[340px] md:w-[500px] lg:w-[620px]">
           <h1
             ref={headingRef}
-            className="font-display text-white text-[48px] md:text-[64px] lg:text-[80px] leading-[1.0] mb-6"
+            className="font-display text-white text-[40px] md:text-[52px] lg:text-[60px] leading-[1.05] mb-6 whitespace-nowrap"
           >
-            <span className="block">{splitTextToChars('Immobilien')}</span>
-            <span className="block">{splitTextToChars('auf Sylt')}</span>
+            <span className="inline-block">{splitTextToChars('Immobilien auf Sylt')}</span>
           </h1>
           <div className="w-[120px] h-[1px] bg-cream/60 mb-4" />
           <span className="font-ui font-bold text-cream text-[13px] uppercase tracking-[0.3em]">

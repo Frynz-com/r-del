@@ -82,9 +82,9 @@ const FounderSection: React.FC = () => {
             <div className="overflow-hidden aspect-[4/3]">
               <img
                 src="/assets/portrait.jpg"
-                alt="Ulrike Rödel - Gründerin"
+                alt="Dieter Rödel - Gründer"
                 loading="lazy"
-                className="w-full h-full object-cover"
+                className="w-full h-full object-cover object-top"
               />
             </div>
             {/* Wave curve overlapping top-right */}
@@ -99,7 +99,7 @@ const FounderSection: React.FC = () => {
             className="order-1 lg:order-2 relative"
           >
             <div className="animate-item">
-              <SectionLabel text="DIE GRÜNDERIN" />
+              <SectionLabel text="DER GRÜNDER" />
             </div>
 
             {/* Wave decoration between label and heading */}
@@ -108,15 +108,29 @@ const FounderSection: React.FC = () => {
             </div>
 
             <h2 className="animate-item font-display text-navy text-[36px] md:text-[48px] leading-[1.1] mb-6">
-              Ulrike Rödel
+              Dieter Rödel
             </h2>
 
-            <p className="animate-item font-body text-navy text-[15px] leading-[1.7] max-w-[500px]">
-              Mit über 25 Jahren Erfahrung im Sylter Immobilienmarkt vereint
-              Ulrike Rödel Fachkompetenz mit einem authentischen Netzwerk. Ihre
-              Philosophie: Jedes Gespräch ist der Anfang einer langfristigen
-              Beziehung.
-            </p>
+            <div className="animate-item font-body text-navy text-[15px] leading-[1.7] max-w-[520px] space-y-4">
+              <p className="font-semibold">
+                Immobilienkauf und -verkauf sind Vertrauenssache. Es zählt die Qualität und nicht die Quantität.
+              </p>
+              <p>
+                Wenn Sie einen kompetenten Ansprechpartner für Ihre Immobilien suchen, dann sprechen Sie mit mir. Sie gewinnen mit mir einen Partner mit nationalen und internationalen Erfahrungen.
+              </p>
+              <p>
+                Durch meine mehrjährige, erfolgreiche Leitung eines der ältesten Makler Unternehmen auf Sylt bin ich mit den Strukturen und Immobilien auf der Insel Sylt bestens vertraut und lege dabei großen Wert auf absolute Unabhängigkeit und Diskretion, die meine Kunden stets ausdrücklich zu schätzen wissen.
+              </p>
+              <p>
+                Profitieren Sie von meinem Wissen als Bankkaufmann und Fachwirt für Industrie und Immobilien und meinen nationalen und internationalen Netzwerken.
+              </p>
+              <p>
+                Vertrauen Sie auf meine Kompetenz und vereinbaren Sie ein unverbindliches Beratungsgespräch. Ich freue mich darauf Sie kennen zu lernen.
+              </p>
+              <p className="italic">
+                Herzliche Grüße von Ihrer Insel Sylt
+              </p>
+            </div>
 
             <div className="animate-item mt-6">
               <AnimatedRule width={80} color="#1C3A5F" />
